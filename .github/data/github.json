@@ -1691,6 +1691,10 @@
       {
        "contributionCount": 0,
        "date": "2026-12-04"
+      },
+      {
+       "contributionCount": 2,
+       "date": "2026-12-05"
       }
      ]
     }
@@ -1698,7 +1702,7 @@
   }
  },
  "followers": {
-  "totalCount": 18
+  "totalCount": 19
  },
  "pinnedItems": {
   "nodes": [
@@ -1847,6 +1851,63 @@
    {
     "defaultBranchRef": {
      "target": {
+      "statusCheckRollup": {
+       "state": "SUCCESS"
+      }
+     }
+    },
+    "description": "A robot with a face that turns tape mazes into a game for children. ESP32, no app, no internet, and a simulator you can run in your browser.",
+    "isArchived": false,
+    "languages": {
+     "edges": [
+      {
+       "node": {
+        "color": "#f34b7d",
+        "name": "C++"
+       },
+       "size": 398901
+      },
+      {
+       "node": {
+        "color": "#3572A5",
+        "name": "Python"
+       },
+       "size": 16362
+      },
+      {
+       "node": {
+        "color": "#f1e05a",
+        "name": "JavaScript"
+       },
+       "size": 4014
+      },
+      {
+       "node": {
+        "color": "#89e051",
+        "name": "Shell"
+       },
+       "size": 3932
+      },
+      {
+       "node": {
+        "color": "#555555",
+        "name": "C"
+       },
+       "size": 2390
+      }
+     ]
+    },
+    "latestRelease": {
+     "publishedAt": "2026-12-05T11:22:47Z",
+     "tagName": "v1.4.3"
+    },
+    "name": "nuri",
+    "pushedAt": "2026-12-05T11:22:47Z",
+    "stargazerCount": 2
+   },
+   {
+    "defaultBranchRef": {
+     "target": {
       "statusCheckRollup": null
      }
     },
@@ -1857,7 +1918,7 @@
     },
     "latestRelease": null,
     "name": "akeanti",
-    "pushedAt": "2026-12-02T02:58:09Z",
+    "pushedAt": "2026-12-04T04:31:40Z",
     "stargazerCount": 4
    },
    {
@@ -2895,6 +2956,6 @@
     "stargazerCount": 4
    }
   ],
-  "totalCount": 33
+  "totalCount": 34
  }
 }
